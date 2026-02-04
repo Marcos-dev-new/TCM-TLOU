@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('images/ellie_background_red.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.app {
+    background-image: linear-gradient(to right, rgb(26, 21, 21), rgb(0, 0, 0));
+    box-shadow: 1vw 1vw 1vw black;
+    border-radius: 1rem;
+    border: solid 1px white;
+    color: white;
+    margin: 5vw auto;
+    width: 90%;
+    padding: 3vw;
+    display: flex;
+    flex-direction: column;
+        text-align: center;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.app h2 {
+    font-size: 2.25vw;
+    font-family: "Amatic SC", sans-serif;
+    text-align: center;
+
+}
+
+.app button {
+    font-family: "Amatic SC", sans-serif;
+    font-size: 1.8vw;
+
+}
+
+.app h1 {
+    font-size: 4vw;
+    border-bottom: 1px solid white;
+    font-family: "Bebas Neue", sans-serif;
+    text-shadow: 0 0 1vw rgb(255, 255, 255);
+    margin: 1vw;
+    text-align: center;
+}
+
+.quiz {
+    padding: 1.25vw;
+}
+
+.btn {
+    font-size: 3vw;
+    cursor: pointer;
+    border-radius: 0.25rem;
+    margin: 1vw;
+    width: 80%;
+    text-align: center;
+    padding: 0.8vw;
+    border: none;
+    background: linear-gradient(90deg, #1b1a1a, #4b4848);
+    color: white;
+    border: solid 1px white;
+    transition: all 0.8s;
+}
+
+.btn:hover:not([disabled]) {
+    box-shadow: 0 0 2vw rgb(255, 255, 255);
+    background: linear-gradient(90deg, #292727, #bbb5b5);
+}
+
+.btn:disabled {
+    cursor: no-drop;
+}
+
+#next-btn {
+    width: 40%;
+    cursor: pointer;
+    padding: 1vw;
+    border-radius: 0.25rem;
+    margin: 3vw auto;
+    border: none;
+    background: linear-gradient(90deg, #bbb5b5, #292727);
+    border: solid 1px black;
+    transition: all 1s;
+    font-size: 2.8vw;
+    color: rgb(255, 255, 255);
+    display: none;
+    font-size: 2.25vw;
+    font-family: "Amatic SC", sans-serif;
+    text-align: center;
+}
+
+
+#next-btn:hover {
+    background: linear-gradient(90deg, #1b1a1a, #4b4848);
+    box-shadow: 0 0 2vw rgb(255, 255, 255);
+    color: white;
+    border: solid 1px white;
+}
+
+.btn.correct {
+    background-color: #4CAF50 !important;
+    color: #ffffff !important;
+    border-color: #4CAF50 !important;
+}
+
+.btn.wrong {
+    background-color: #e74c3c !important;
+    color: #ffffff !important;
+    border-color: #e74c3c !important;
+}
+
+@media (max-width: 600px) {
+
+    button.btn{
+        font-size: 5vw;
+    }
+
+    div.quiz h2{
+        font-size: 5vw;
+    }
+
+    div.app h1{
+        font-size: 8vw;
+    }
+
+    button#next-btn{
+        font-size: 5vw;
+    }
+
+    .app{
+        height: 100vh;
+        padding: 5vw;
+    }
+
+
+}

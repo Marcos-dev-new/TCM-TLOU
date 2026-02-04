@@ -1,0 +1,224 @@
+main {
+    display: flex;
+    flex-direction: row;
+    background-image: url('images/background_principais_image.jpg');
+    min-height: 100vh;
+    background-size: cover;
+    background-attachment: fixed;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.ellie a img {
+    width: 270px;
+    height: 480px;
+    border-radius: 1rem;
+    filter: drop-shadow(0 0 0.8vw rgb(245, 6, 6));
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    transform-style: preserve-3d;
+}
+
+.ellie a img:hover {
+    transform: rotateY(10deg) rotateX(10deg) scale(1.05);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.6);
+}
+
+.ellie {
+    display: flex;
+    flex-direction: column;
+    padding: 0.8vw;
+    text-align: center;
+    font-family: "Amatic SC", sans-serif;
+    color: white;
+    margin: 0.4vw;
+}
+
+
+
+.abby {
+    display: flex;
+    flex-direction: column;
+    padding: 0.8vw;
+    text-align: center;
+    font-family: "Amatic SC", sans-serif;
+    color: white;
+    margin: 0.4vw;
+}
+
+.abby a img {
+    width: 270px;
+    height: 480px;
+    border-radius: 1rem;
+    filter: drop-shadow(0 0 0.8vw rgb(0, 16, 245));
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    transform-style: preserve-3d;
+}
+
+
+.abby a img:hover {
+    transform: rotateY(10deg) rotateX(10deg) scale(1.05);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.6);
+}
+
+.joel{
+    display: flex;
+    flex-direction: column;
+    padding: 0.8vw;
+    text-align: center;
+    font-family: "Amatic SC", sans-serif;
+    color: white;
+    margin: 0.4vw;
+}
+
+.joel a img:hover{
+    transform: rotateY(10deg) rotateX(10deg) scale(1.05);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.6);
+}
+
+.joel a img{
+    width: 270px;
+    height: 480px;
+    border-radius: 1rem;
+    filter: drop-shadow(0 0 0.8vw rgb(255, 255, 255));
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    transform-style: preserve-3d;
+}
+
+@media (max-width: 600px) {
+  .menu-mobile-icon {
+    display: block;
+    margin-left: 0.6vw;
+  }
+
+  .nav-links {
+    display: none;
+    /* esconde os links */
+    width: 100%;
+  }
+
+  nav {
+    justify-content: space-around;
+    padding: 1vw;
+  }
+
+  .shop {
+    border: solid 1px white;
+    border-radius: 1rem;
+    padding: 0.5vw 1.5vw;
+  }
+
+  nav a {
+    font-size: 1.2rem;
+  }
+
+  footer {
+    flex-direction: column;
+  }
+
+  a.end {
+    font-size: 3vw;
+  }
+
+  div.separate {
+    height: 5vh;
+  }
+
+  section.tlou img {
+    width: 298px;
+    height: 190px;
+    text-align: center;
+  }
+
+  section.tlou {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  div.text p {
+    font-size: 3vw;
+  }
+
+  div.text h1 {
+    font-size: 5vw;
+  }
+
+  .login {
+    font-size: 1.25rem;
+  }
+
+  div.vagalume {
+    display: flex;
+  }
+
+  .fa-bars {
+    font-size: 1.5rem;
+    animation: slideDown 0.4s ease forwards;
+  }
+
+  .fa-time {
+    font-size: 1.5rem;
+  }
+
+  div.text div {
+    margin-left: 40%;
+  }
+
+  div.awesome {
+    flex-direction: column;
+  }
+
+  div.naughty h3 {
+    font-size: 1rem;
+  }
+
+  nav a:not(.vagalume)::after {
+    content: "";
+    width: 100%;
+    height: 2px;
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%) scaleX(0);
+    transform-origin: center;
+    transition: transform 500ms ease;
+    background-color: grey;
+    bottom: 0vw;
+}
+
+div.vagalume{
+  margin-left: 2vw;
+}
+
+  div.menu:hover div.submenu {
+    display: flex;
+  }
+
+/* No mobile: comportamento controlado via JS */
+div.submenu.show {
+  display: flex;
+  position: relative;
+  width: 100%;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+
+}
+
+div.menu button{
+  font-size: 4vw;
+}
+
+main{
+    flex-direction: column;
+}
+
+}

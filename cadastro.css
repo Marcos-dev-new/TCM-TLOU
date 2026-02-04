@@ -1,0 +1,141 @@
+main {
+    background-image: url('images/cadastro_ellie.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    min-height: 90vh;
+    background-position-y: 10vh;
+    display: flex;
+    flex-direction: row;
+
+}
+
+.cadastro {
+    display: flex;
+    border: solid 1px white;
+    margin: 2vw;
+    width: 70%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Amatic SC", sans-serif;
+    color: rgb(255, 255, 255);
+    background-image: linear-gradient(to right, rgb(26, 21, 21), rgb(0, 0, 0));
+    box-shadow: 1vw 1vw 1vw black;
+    border-radius: 1rem;
+}
+
+.ellie {
+    display: flex;
+    width: auto;
+    height: auto;
+    position: absolute;
+    left: 75%;
+    top: 25%;
+}
+
+.ellie img {
+    filter: drop-shadow(0 0 1vw rgba(0, 0, 0, 1));
+}
+
+.efect-left {
+    visibility: hidden;
+}
+
+.efect-top {
+    visibility: hidden;
+}
+
+input {
+    background-color: rgb(143, 140, 136);
+    box-shadow: 0.3rem 0.4rem 0.3rem rgba(0, 0, 0, 0.5);
+    width: 45vw;
+    padding: 1.5vw;
+    border: none;
+    border-radius: 1rem;
+    font-size: 3vw;
+}
+
+::placeholder {
+    color: white;
+    font-size: 2.5vw;
+    text-align: center;
+}
+
+.btn-entrar {
+    background: linear-gradient(90deg, #1b1a1a, #4b4848);
+    color: white;
+    font-weight: bold;
+    font-size: 2vw;
+    padding: 1vw 3vw;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+    box-shadow: 0.4rem 0.5rem 0.8rem rgba(0, 0, 0, 0.6);
+    transition: all 0.3s ease;
+    width: auto;
+    margin-top: 3vw;
+    transition: 2s;
+}
+
+.cadastro div {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: 1vw;
+}
+
+.btn-create {
+    background: linear-gradient(90deg, #1b1a1a, #4b4848);
+    color: white;
+    font-weight: bold;
+    font-size: 2vw;
+    padding: 1vw 3vw;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+    box-shadow: 0.4rem 0.5rem 0.8rem rgba(0, 0, 0, 0.6);
+    width: auto;
+}
+
+.cadastro div div {
+    display: flex;
+    flex-direction: column;
+}
+
+input:hover {
+    background-color: rgb(100, 98, 95);
+    box-shadow: 0 0 1rem rgba(255, 255, 255, 0.3);
+    transition: all 0.5s ease;
+}
+
+/* RESPONSIVO */
+@media (max-width: 600px) {
+
+    .ellie {
+        display: none !important;
+        position: static;
+    }
+
+    main {
+        height: 5vh;
+    }
+
+    .btn-entrar {
+        font-size: 5vw;
+        margin-top: 9vw;
+    }
+
+    .btn-create {
+        font-size: 5vw;
+    }
+
+    div.cadastro {
+        margin: 3vw auto;
+        align-items: center;
+        text-align: center;
+    }
+
+
+
+}

@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    background-color: transparent;
+    align-items: center;
+    justify-content: space-around;
+    height: 12vh;
+    /* divisória de marcação - A partir desta configuração, o menu se torna fixo */
+    position: fixed; /* Torna o nav fixo */
+    top: 0; /* Prende no topo */
+    left: 0; /* Alinha à esquerda */
+    width: 100%; /* Ocupa toda a largura */
+    z-index: 1000; /* Garante que fique acima de outros elementos */
+    box-sizing: border-box; /* Inclui padding na largura total */
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-family: "IBM Plex Sans Condensed", sans-serif;
+    font-size: 1.5vw;
+    text-shadow: 1vw 1vw 1vw black;
+    position: relative;
+}
+
+nav a:not(.login)::after {
+    content: "";
+    width: 100%;
+    height: 2px;
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%) scaleX(0);
+    transform-origin: center;
+    transition: transform 500ms ease;
+    background-color: grey;
+    bottom: 0vw;
+}
+
+nav a:hover::after {
+    transform: translateX(-50%) scaleX(1);
+}
+
+nav a:hover {
+    color: grey;
+}
+
+.login {
+    font-size: 1.8vw;
+    margin: 1vw;
+    color: black;
+    transition: 800ms;
+}
+
+div.shop {
+    display: flex;
+    align-items: center;
+    background-color: white;
+}
+
+.end {
+    font-size: 1.5vw;
+    margin: 1vw;
+    color: rgb(255, 255, 255);
+
+}
+
+.end:hover {
+    color: grey;
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    background-color: transparent;
+    align-items: center;
+    justify-content: center;
+    height: auto;
+}
+
+footer h3 {
+    color: rgba(255, 255, 255, 0.473);
+    font-family: "IBM Plex Sans Condensed", sans-serif;
+    font-size: 1.5vw;
+}
+
+footer i {
+    color: white;
+    margin: 2vw;
+}
+
+div.awesome {
+    display: flex;
+    flex-direction: row;
+    padding: 0.5vw;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1vw;
+}
+
+footer a {
+    text-decoration: none;
+    color: white;
+    font-family: "IBM Plex Sans Condensed", sans-serif;
+    font-size: 1.5vw;
+}
+
+div.naughty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 2vw;
+}
+
+::selection {
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+}

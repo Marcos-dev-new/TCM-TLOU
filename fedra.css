@@ -1,0 +1,121 @@
+main {
+    background-image: url('images/fedrabg.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    height: auto;
+
+}
+
+h1 {
+    font-family: "Amatic SC", sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 3vw;
+    text-shadow: 0 0 1vw rgba(255, 255, 255, 1);
+    border-radius: 1rem;
+    padding: 1vw;
+    background-color: rgba(0, 0, 0, 0.521);
+    border: solid 1px white;
+}
+
+.all {
+    display: flex;
+    flex-direction: row;
+}
+
+
+
+p {
+    color: white;
+    font-size: 1.30vw;
+    padding: 0.3vw;
+    border-radius: 1rem;
+    padding: 1.5vw;
+    background-color: rgba(0, 0, 0, 0.521);
+    border: solid 1px white;
+}
+
+.explain {
+    display: flex;
+    padding: 2vw;
+    margin: 0vw auto;
+    text-align: center;
+    flex-direction: column;
+}
+
+.image_fedra img {
+    width: 19.89vw;
+    height: 23.5vw;
+    border-radius: 1rem;
+    margin: 1vw;
+    filter: drop-shadow(0 0 1vw rgb(0, 0, 0, 0.8));
+    animation: flutuar 2s ease-in-out infinite;
+
+}
+
+.image_fedra img:hover {
+    filter: drop-shadow(0 0 1vw rgba(255, 255, 255, 0.8));
+    cursor: pointer;
+}
+
+.image_fedra {
+    display: flex;
+    padding: 3vw;
+    margin: 0vw auto;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.soldier {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1vw;
+    margin: 3vw;
+}
+
+.soldier img {
+    width: 26vw;
+    height: 16vw;
+    border-radius: 1rem;
+    filter: drop-shadow(0 0 1vw rgb(0, 0, 0, 0.8));
+}
+
+.ellie{
+    width:  540px;
+    height: 340px;
+}
+
+/* Animação de flutuar */
+@keyframes flutuar {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+
+
+@media (max-width: 600px) {
+
+
+    p {
+        font-size: 3vw;
+    }
+
+    h1 {
+        font-size: 5vw;
+    }
+
+    .all {
+        flex-direction: column;
+    }
+}

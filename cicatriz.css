@@ -1,0 +1,105 @@
+main {
+    background-image: url('images/scar_bg.avif');
+    background-attachment: fixed;
+    background-size: cover;
+    min-height: 90vh;
+    display: flex;
+    flex-direction: row;
+}
+
+h1 {
+    font-family: "Amatic SC", sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 3vw;
+    text-shadow: 0 0 1vw rgba(255, 255, 255, 1);
+    border-radius: 1rem;
+    padding: 1vw;
+    background-color: rgba(0, 0, 0, 0.521);
+    border: solid 1px white;
+}
+
+.all {
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+p {
+    color: white;
+    font-size: 1.30vw;
+    padding: 0.3vw;
+    border-radius: 1rem;
+    padding: 1.5vw;
+    background-color: rgba(0, 0, 0, 0.521);
+    border: solid 1px white;
+}
+
+.explain {
+    display: flex;
+    padding: 2vw;
+    margin: 0vw auto;
+    text-align: center;
+    flex-direction: column;
+}
+
+.image_serafit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1vw;
+    margin: 3vw;
+    flex-direction: row;
+    flex: 1;
+}
+
+.image_serafit img {
+    border-radius: 2rem;
+    filter: drop-shadow(0 0 1vw rgb(0, 0, 0, 0.8));
+    padding: 1vw;
+    transition: ease-in-out  all 0.5s;
+   width: 39.531vw;
+   height: 24.89vw;
+}
+
+.image_serafit img:hover{
+    filter: drop-shadow(0 0 1vw rgba(245, 6, 6, 1));
+    cursor: pointer;
+}
+
+
+
+/* Animação de flutuar */
+@keyframes flutuar {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+
+
+    p {
+        font-size: 3vw;
+    }
+
+    h1 {
+        font-size: 5vw;
+    }
+
+    .all {
+        flex-direction: column;
+    }
+
+    .image_serafit{
+        flex-direction: column;
+    }
+}

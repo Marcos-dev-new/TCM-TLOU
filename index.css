@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Condensed:wght@300;400&display=swap');
+
+#carouselExampleControls .carousel-control-prev,
+#carouselExampleControls .carousel-control-next {
+  top: 10%;
+  transform: translateY(-15%);
+  z-index: 1;
+  /* garante que não fiquem sobre o menu */
+}
+
+div.awesome {
+  display: flex;
+  flex-direction: row;
+  padding: 0.5vw;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1vw;
+}
+
+.tlou {
+  flex-direction: row;
+  display: flex;
+  padding: 2.5vw;
+  background-image: url('images/joel_rain_tlou.webp');
+  background-attachment: fixed;
+  background-size: cover;
+
+}
+
+div.text {
+  display: flex;
+  flex-direction: column;
+  margin: 2vw;
+  padding: 1vw;
+
+}
+
+div.text a {
+  text-decoration: none;
+  color: black;
+  position: relative;
+  z-index: 2;
+}
+
+.tlou img {
+  box-shadow: 0.3vw 0.3vw 0.3vw black;
+}
+
+.tlou p {
+  color: white;
+  font-size: 1.25vw;
+  text-align: justify;
+}
+
+.tlou h1 {
+  color: white;
+  font-size: 3vw;
+}
+
+
+div.text div {
+  background-color: white;
+  box-shadow: 0.3vw 0.3vw 0.3vw black;
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  padding: 1vw;
+  padding-bottom: 0.2vw;
+  transition: color 0.7s ease;
+  transition: 0.5s;
+  text-align: center;
+}
+
+div.text div::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 100%;
+  background: rgb(0, 0, 0);
+  z-index: 1;
+  transition: width 1s ease;
+}
+
+div.text div:hover::before {
+  width: 100%;
+}
+
+div.text div p {
+  color: black;
+}
+
+div.text div:hover p {
+  color: white;
+  position: relative;
+  z-index: 2;
+  /* mantém o texto acima da camada preta do ::before */
+  transition: color 0.5s ease;
+}
+
+.efect-top {
+  visibility: hidden;
+}
+
+
+@keyframes slideDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-20%);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.carousel-caption {
+  font-family: 'Roboto Condensed', sans-serif;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+  letter-spacing: 0.5px;
+  margin-bottom: 3rem;
+  /* mais margem em relação ao slide */
+}
+
+.carousel-caption h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+  color: #e8e8e8;
+  text-transform: uppercase;
+  margin-bottom: 0.3rem;
+}
+
+@media (max-width: 768px) {
+
+  section.tlou img {
+    width: 298px;
+    height: 190px;
+    text-align: center;
+  }
+
+  section.tlou {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  div.text p {
+    font-size: 3vw;
+  }
+
+  div.text h1 {
+    font-size: 5vw;
+  }
+}

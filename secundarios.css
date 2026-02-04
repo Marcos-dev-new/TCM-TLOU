@@ -1,0 +1,91 @@
+.galeria {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    margin: 0 auto;
+}
+
+.fotinhas {
+    flex: 20%;
+    display: flex;
+    flex-direction: column;
+    padding: 1vw;
+    margin: 1vw;
+    color: rgb(255, 255, 255);
+    background-image: linear-gradient(to right, rgb(26, 21, 21), rgb(0, 0, 0));
+    box-shadow: 1vw 1vw 1vw black;
+    border-radius: 1rem;
+    border: solid 1px white;
+    flex-direction: column;
+}
+
+.fotinhas div {
+    display: flex;
+    flex-direction: row !important;
+}
+
+.fotinhas img {
+    margin: 1vw;
+    border-radius: 0.25rem;
+}
+
+.fotinhas img:hover {
+    cursor: pointer;
+    filter: drop-shadow(0 0 1vw rgba(255, 255, 255, 1));
+
+}
+
+.fotona {
+    flex: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+main {
+    background-image: url('images/cadastro_ellie.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    min-height: 90vh;
+    background-position-y: 10vh;
+    height: auto;
+
+
+}
+
+.fotona img#ampliada {
+    width: 57.29vw;
+    /* largura desejada em desktop */
+    height: auto;
+    /* mantém proporção automática */
+    max-height: 75vh;
+    /* limita altura a 75% da altura da viewport */
+    object-fit: contain;
+    /* garante a imagem inteira visível sem crop */
+    display: block;
+    opacity: 1;
+    transition: opacity 360ms ease;
+     box-shadow: 0 0 1vw rgb(255, 0, 0);
+}
+
+#ampliada {
+  background-color: rgba(0,0,0,0.3);
+  padding: 1vw;
+}
+
+@media (max-width: 600px) {
+div.galeria{
+    flex-direction: column;
+    padding: 2vw;
+}
+
+div.fotinhas {
+    align-items: center;
+    margin: 1vw;
+ }
+
+
+
+}

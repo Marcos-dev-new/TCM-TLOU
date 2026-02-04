@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fedra - The Last Of Us</title>
+    <!--link favico abaixo-->
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+    <!--Link fonte awesome abaixo-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!--Link css Global e da página em questão-->
+    <link rel="stylesheet" href="fedra.css">
+    <link rel="stylesheet" href="global.css">
+    <!--link fonte ibm-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=IBM+Plex+Sans+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+    <!--Carousel logo abaixo-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!--Link para biblioteca Scroll Reveal-->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!--Java Script do Site todo-->
+    <script src="home.js" defer></script>
+    <!--link fonte-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Bebas+Neue&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    <!-- Modal da imagem em tela cheia -->
+    <div id="imagemFullscreen" class="modal" onclick="fecharImagem()">
+        <span class="fechar">&times;</span>
+        <img src="#" class="modal-conteudo" id="imgAmpliada" alt="imagem-ampliada">
+        <div id="legenda"></div>
+    </div>
+    <nav>
+        <div class="menu-mobile-icon">
+            <i class="fa fa-bars" id="menu-icon"></i>
+        </div>
+
+        <div class="nav-links" id="nav-links">
+            <a href="Home.html">Home</a>
+            <a href="historia.html">story</a>
+            <div class="menu">
+                <button>Cursiositys <i class="fa fa-angle-down" aria-hidden="true"></i>
+                </button>
+                <div class="submenu">
+                    <a href="serie.html">the Serie</a>
+                    <a href="testequiz.html">Quiz</a>
+                    <a href="left.html">left Behind</a>
+                </div>
+            </div>
+            <div class="menu">
+                <button>Charachters <i class="fa fa-angle-down" aria-hidden="true"></i>
+                </button>
+                <div class="submenu">
+                    <a href="principais.html">Main c.</a>
+                    <a href="secundarios.html">Secondary c.</a>
+                    <a href="infected.html">Infected</a>
+                </div>
+            </div>
+            <div class="menu">
+                <button>Corporations <i class="fa fa-angle-down" aria-hidden="true"></i>
+                </button>
+                <div class="submenu">
+                    <a href="vagalume.html">Fireflie</a>
+                    <a href="cicatriz.html">Scars</a>
+                    <a href="wlf.html">Wlf</a>
+                    <a href="fedra.html">Fedra</a>
+                </div>
+            </div>
+        </div>
+        <div class="vagalume">
+            <a class="fireflie" href="Home.html"><img src="images/center_fieflie_img-removebg-preview.png"
+                    alt="fireflie"></a>
+        </div>
+        <div class="shop">
+            <a class="login" href="cadastro.html"><i class="fa fa-user-circle" aria-hidden="true"></i></a>
+            <a class="login" href="fedra.html">
+                <i class="fa fa-font-awesome" aria-hidden="true"></i> </a>
+        </div>
+    </nav>
+    <main>
+        <div class="all">
+            <div class="explain appear-effect12">
+                <h1>FEDRA</h1>
+                <p>FEDRA (Federal Disaster Response Agency) is the military authority that took control of the United
+                    States
+                    after the collapse caused by the Cordyceps fungus infection. Its initial goal was to contain the
+                    pandemic and
+                    maintain order, but, over the years, it has become an oppressive and authoritarian force. FEDRA
+                    governs
+                    the quarantine zones with an iron fist, imposing curfews, rationing, and severe punishments for
+                    those
+                    who disobey. Many citizens see the organization as a dictatorship masked as protection, since
+                    violence
+                    and corruption within its ranks have become commonplace. Still, some believe that, without FEDRA,
+                    humanity would have completely succumbed to chaos</p>
+
+            </div>
+            <div class="image_fedra appear-effect11"><img src="images/Fedra-logo.webp" alt="logo Fedra" onclick="abrirImagem(this)">
+            </div>
+        </div>
+        <div class="all">
+            <div class="soldier appear-effect10">
+                <img src="images/fedra_logo.avif" alt="image_fedra soldier">
+            </div>
+            <div class="explain appear-effect12">
+                <h1>The End</h1>
+                <p>
+                    Over time, FEDRA became an institution that ruled through rigidity and fear, controlling food,
+                    medicine, and movement within the quarantine zones. Its constant military presence, along with
+                    corruption and abuses of authority, turned civilian life into a state of survival and submission.
+                    Even so, many see the organization as the only barrier between society and total collapse, while
+                    others view it as a symbol of how far humanity can distort itself in the attempt to preserve what
+                    little remains of the world.
+                </p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="naughty">
+            <h3> &trade; All Rights Reserved To:</h3>
+            <a href="https://www.naughtydog.com/" target="_blank"><img
+                    src="images/naughty_dog_footer-removebg-preview.png" alt="logo naughty dogs"></a>
+        </div>
+        <div class="awesome">
+            <a class="end" href="https://github.com/Marcos-dev-new" target="_blank"> <i class="fa fa-github"
+                    aria-hidden="true"></i>Github</a>
+            <a class="end " href="https://www.instagram.com/thelastofus/" target="_blank"><i class="fa fa-instagram"
+                    aria-hidden="true"></i>Instagram</a>
+            <a class="end " href="https://www.youtube.com/channel/UC1GM7MhsJZq_ZXnMO4o1rug" target="_blank"> <i
+                    class="fa fa-youtube-play" aria-hidden="true"></i>Youtube</a>
+            <a class="end" href="https://x.com/thelastofushbo" target="_blank"> <i class="fa fa-twitter"
+                    aria-hidden="true"></i>Twitter</a>
+            <a class="end" href="sobre.html"> <i class="fa fa-coffee" aria-hidden="true"></i>About</a>
+        </div>
+    </footer>
+</body>
+
+</html>

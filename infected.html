@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infectados - The Last Of Us</title>
+    <!--link favico abaixo-->
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+    <!--Link fonte awesome abaixo-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!--Link css Global e da página em questão-->
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="infected.css">
+    <!--link fonte ibm-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=IBM+Plex+Sans+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Bebas+Neue&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <!--Carousel logo abaixo-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!--Link para biblioteca Scroll Reveal-->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!--Java Script do Site todo-->
+    <script src="home.js" defer></script>
+    <!--link fonte-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <!-- Modal da imagem em tela cheia -->
+    <div id="imagemFullscreen" class="modal" onclick="fecharImagem()">
+        <span class="fechar">&times;</span>
+        <img src="#" class="modal-conteudo" id="imgAmpliada" alt="imagem-ampliada">
+        <div id="legenda"></div>
+    </div>
+    <nav>
+        <div class="menu-mobile-icon">
+            <i class="fa fa-bars" id="menu-icon"></i>
+        </div>
+
+        <div class="nav-links" id="nav-links">
+            <a href="Home.html">Home</a>
+            <a href="#">História</a>
+            <div class="menu">
+                <button>Curiosidades <i class="fa fa-angle-down" aria-hidden="true"></i>
+                </button>
+                <div class="submenu">
+                    <a href="serie.html">A série</a>
+                    <a href="testequiz.html">Quiz</a>
+                    <a href="left.html">left Behind</a>
+                </div>
+            </div>
+            <div class="menu">
+                <button>Personagens <i class="fa fa-angle-down" aria-hidden="true"></i>
+                </button>
+                <div class="submenu">
+                    <a href="principais.html">Principais</a>
+                    <a href="secundarios.html">Secundários</a>
+                    <a href="infected.html">Infectados</a>
+                </div>
+            </div>
+            <div class="menu">
+                <button>Instituições <i class="fa fa-angle-down" aria-hidden="true"></i>
+                </button>
+                <div class="submenu">
+                    <a href="vagalume.html">Vagalumes</a>
+                    <a href="cicatriz.html">Cicatrizes</a>
+                    <a href="wlf.html">Wlf</a>
+                    <a href="fedra.html">Fedra</a>
+                </div>
+            </div>
+        </div>
+        <div class="vagalume">
+            <a class="fireflie" href="Home.html"><img src="images/center_fieflie_img-removebg-preview.png"
+                    alt="fireflie"></a>
+        </div>
+        <div class="shop">
+            <a class="login" href="cadastro.html"><i class="fa fa-user-circle" aria-hidden="true"></i></a>
+            <a class="login" href="https://thelastofusstore.com/" target="_blank">
+                <i class="fa fa-shopping-cart" aria-hidden="true"></i> </a>
+        </div>
+    </nav>
+    <main>
+        <section class="beginning">
+            <div class="begin">
+                <div class="appear-effect1">
+                    <img src="images/infected_image_main_bg-removebg-preview.png" alt="infected image">
+                </div>
+                <div class="appear-effect4">
+                    <h1>Os infectados</h1>
+                    <p>Em The Last of Us, os infectados são o resultado de uma mutação realista e aterrorizante do fungo
+                        Cordyceps, que na natureza controla insetos, mas no universo do jogo evoluiu para infectar seres
+                        humanos. O surto começou quando uma variação do fungo — o Cordyceps Brain Infection (CBI) —
+                        sofreu
+                        mutações causadas por mudanças climáticas, adaptando-se para sobreviver em temperaturas
+                        corporais
+                        humanas. A transmissão se dá principalmente através de mordidas, embora no início da epidemia
+                        também
+                        fosse possível a contaminação por esporos no ar.</p>
+                    <p>
+                        O fungo toma o controle do hospedeiro a partir do cérebro, destruindo gradualmente suas funções
+                        cognitivas e transformando o corpo em uma ferramenta para espalhar a infecção. À medida que o
+                        tempo
+                        passa, o fungo se desenvolve dentro do corpo, moldando fisicamente a aparência e o comportamento
+                        do
+                        infectado.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <div class="separate"></div>
+        <section class="stages">
+            <div class="content">
+                <div class="appear-effect5">
+                    <h1>
+                        Estágios da Infecção
+                    </h1>
+                    <p>
+                        Corredores (Runners)
+                        São os recém-infectados — ainda mantêm uma aparência quase humana, mas completamente
+                        dominados pela raiva e pelo instinto de caçar. São rápidos, agressivos e agem em grupos.
+                    </p>
+                    <p>
+                        Perseguidores (Stalkers)
+                        Representam a transição entre Corredores e Estaladores. O fungo começa a se projetar pela pele e
+                        o comportamento torna-se mais furtivo. Escondem-se nas sombras e atacam de surpresa, misturando
+                        agilidade e discrição.
+                    </p>
+                    <p>
+                        Estaladores (Clickers)
+                        Após anos de infecção, o fungo consome por completo a cabeça do hospedeiro, criando uma crosta
+                        de esporos endurecidos. Cegos, eles “enxergam” por ecolocalização — emitindo estalos
+                        característicos (“clicks”) para detectar o ambiente. São extremamente perigosos e letais ao
+                        menor contato.
+                    </p>
+                    <p>
+                        Baiacus (Bloaters)
+                        Infectados há décadas, o fungo cobre totalmente o corpo com placas espessas e resistentes,
+                        tornando-os lentos, mas quase imunes a balas. Eles lançam esporos tóxicos como arma e podem
+                        esmagar suas vítimas com força bruta.
+                    </p>
+                </div>
+                <div class="image appear-effect11">
+                    <img src="images/inform_infected_image.jpg" alt="Poster dos infectados" onclick="abrirImagem(this)">
+                </div>
+            </div>
+        </section>
+        <div class="separate"></div>
+        <section class="variation">
+            <div class="allcontent">
+                <div class="vari appear-effect4">
+                    <h1>As Variações da Infecção: O Horror em Evolução</h1>
+                    <p>A infecção pelo Cordyceps não é estática. Assim como a natureza que lhe deu origem, ela se
+                        adapta, muta e sobrevive — moldando corpos humanos em novas expressões do terror. Entre as
+                        sombras do mundo arruinado, surgem variações que desafiam até mesmo o que se entende como
+                        “vida”.</p>
+                    <h3>Espreitadores (Stalkers)</h3>
+                    <p>Entre o humano e o monstruoso, os Espreitadores são o reflexo do medo silencioso. Agachados nas
+                        ruínas e nas paredes cobertas de fungos, eles esperam. Não correm como Corredores, nem gritam
+                        como Estaladores — apenas observam. A infecção ainda preserva fragmentos de consciência, uma
+                        agonia que se esconde atrás dos olhos vazios. São a encarnação da transição, o momento exato em
+                        que a humanidade morre, mas o corpo ainda se recusa a aceitar.</p>
+                    <h3>Trôpegos (Shamblers)</h3>
+                    <p>Surgidos em regiões úmidas e abafadas, os Trôpegos são aberrações cobertas por placas inchadas de
+                        fungo. Seus corpos exalam nuvens tóxicas de esporos, uma defesa orgânica e letal. Diferente dos
+                        Baiacus, que são resistentes e quase majestosos em sua brutalidade, os Trôpegos são deformes,
+                        pulsantes — um lembrete de que o Cordyceps não apenas mata, mas experimenta. Em cada bolha de
+                        infecção que explode, há o avanço da natureza sobre o que restou da civilização..</p>
+                    <h3>Rato (Rat King)</h3>
+                    <p>O Rato é o ápice da infecção — um amálgama de corpos fundidos, um único ser composto por
+                        múltiplas vítimas que se tornaram inseparáveis. É a prova de que o Cordyceps já transcendeu a
+                        individualidade. Ali, não há mais seres distintos, mas um coletivo de morte e instinto,
+                        respirando em uníssono. O Rato é a materialização do fim da humanidade: um organismo que já não
+                        reconhece o conceito de “eu”. Ele é a colmeia viva, o eco final da evolução do fungo.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="naughty">
+            <h3> &trade; All Rights Reserved To:</h3>
+            <a href="https://www.naughtydog.com/" target="_blank"><img
+                    src="images/naughty_dog_footer-removebg-preview.png" alt="logo naughty dogs"></a>
+        </div>
+        <div class="awesome">
+            <a class="end" href="https://github.com/Marcos-dev-new" target="_blank"> <i class="fa fa-github"
+                    aria-hidden="true"></i>Github</a>
+            <a class="end " href="https://www.instagram.com/thelastofus/" target="_blank"><i class="fa fa-instagram"
+                    aria-hidden="true"></i>Instagram</a>
+            <a class="end " href="https://www.youtube.com/channel/UC1GM7MhsJZq_ZXnMO4o1rug" target="_blank"> <i
+                    class="fa fa-youtube-play" aria-hidden="true"></i>Youtube</a>
+            <a class="end" href="https://x.com/thelastofushbo" target="_blank"> <i class="fa fa-twitter"
+                    aria-hidden="true"></i>Twitter</a>
+            <a class="end" href="sobre.html"> <i class="fa fa-coffee" aria-hidden="true"></i>Sobre</a>
+        </div>
+    </footer>
+</body>
+
+</html>

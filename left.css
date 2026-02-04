@@ -1,0 +1,55 @@
+main {
+    background-image: url('images/scgame_background_image\ \(1\).jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    min-height: 80vh;
+    background-position-y: 10vh;
+}
+
+.lft_content {
+    display: flex;
+    flex-direction: column;
+    padding: 1vw;
+    text-align: justify;
+    text-align: center;
+    align-items: center;
+}
+
+.lft_content img {
+    border-radius: 1rem;
+    width: 36.01756954612006vw;
+    height: 20.20497803806735vw;
+    margin-left: 2vw;
+    filter: drop-shadow(0 0 1vw rgb(0, 0, 0));
+    margin-top: 3vw;
+}
+
+h1 {
+    font-family: "Amatic SC", sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 6vw;
+    text-shadow: 0 0 1vw rgba(255, 255, 255, 1);
+}
+
+p {
+    color: white;
+    font-size: 1.30vw;
+    padding: 0.3vw;
+}
+
+@media (max-width: 600px) {
+
+p{
+    font-size: 3vw;
+}
+
+.lft_content img {
+    border-radius: 1rem;
+    width: 72.01756954612006vw;
+    height: 40.20497803806735vw;
+    margin-left: 2vw;
+    filter: drop-shadow(0 0 1vw rgb(0, 0, 0));
+    margin-top: 3vw;
+}
+
+}

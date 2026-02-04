@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Last Of Us</title>
+  <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="mariposa.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="moth">
+    <a href="Home.html" id="mariposaLink">
+      <img src="images/mariposa_page_symbol-removebg-preview.png" alt="mariposa - tlou2" id="mariposaImg">
+    </a>
+  </div>
+
+  <div class="message" id="a"></div>
+
+  <script>
+    const mariposa = document.getElementById("mariposaImg");
+    const link = document.getElementById("mariposaLink");
+
+    // desativa o hover antes da animação terminar
+    link.style.pointerEvents = "none";
+
+    // ativa após o fim da animação
+    mariposa.addEventListener("animationend", () => {
+      link.style.pointerEvents = "auto";
+    });
+
+    function aparecerTexto() {
+      document.getElementById("a").innerHTML =
+        "&quot;Não importa o que aconteça. Você está sempre lutando por algo&quot; - Joel Miller";
+      document.getElementById("a").classList.add("aparecer");
+    }
+
+    function desaparecerTexto() {
+      document.getElementById("a").innerHTML = "";
+      document.getElementById("a").classList.remove("aparecer");
+    }
+
+    // só adiciona os eventos após o fim da animação
+    mariposa.addEventListener("animationend", () => {
+      link.addEventListener("mouseover", aparecerTexto);
+      link.addEventListener("mouseout", desaparecerTexto);
+    });
+  </script>
+</body>
+
+</html>

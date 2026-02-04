@@ -1,0 +1,67 @@
+body {
+  background: #000000;
+}
+
+.moth {
+  display: flex;
+  margin: 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 50%;
+}
+
+.moth a img {
+  animation: descerSuave 1s ease-out;
+}
+
+a {
+  transition: 1.5s;
+  color: white;
+}
+
+a:hover {
+  filter: drop-shadow(0 0 10vw rgba(255, 255, 255, 1));
+}
+
+.message {
+  display: flex;
+  margin: 0 auto;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2%;
+  color: white;
+  font-size: 2.5rem;
+  font-family: "Amatic SC", sans-serif;
+  transition: opacity 5s ease;
+  opacity: 0;
+  text-shadow: 0 0 1rem rgba(255, 255, 255, 0.7);
+}
+
+.message.aparecer {
+  opacity: 1;
+}
+
+@keyframes descerSuave {
+  0% {
+    opacity: 0;
+    transform: translateY(4vw);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .moth a img {
+    width: 40vw;
+  }
+
+  .moth {
+    margin-top: 50%;
+  }
+
+  .message {
+    display: none;
+  }
+}

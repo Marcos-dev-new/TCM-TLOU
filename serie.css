@@ -1,0 +1,61 @@
+.serie_intro {
+    display: flex;
+    flex-direction: row;
+    padding: 1vw;
+    text-align: justify;
+}
+
+.serie_intro div {
+    display: flex;
+    padding: 1vw;
+    flex-direction: column;
+    margin: 2vw;
+}
+
+.serie_intro img {
+    width: 43.92386530014641vw;
+    height: 39.53147877013177vw;
+    margin: 1vw;
+    border-radius: 1rem;
+    filter: drop-shadow(0 0 1vw rgb(0, 0, 0));
+}
+
+main {
+    background-image: url('images/stages_background\ \(1\).jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    min-height: 100vh;
+    background-position-y: 10vh;
+}
+
+h1 {
+    font-family: "Amatic SC", sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 6vw;
+    text-shadow: 0 0 1vw rgba(255, 255, 255, 1);
+
+}
+
+p {
+    color: white;
+    font-size: 1.30vw;
+    padding: 0.3vw;
+}
+
+@media (max-width: 600px) {
+
+div.serie_intro{
+    flex-direction: column;
+    text-align: center;
+}
+
+div.serie_intro img{
+    margin: 0vw auto;
+}
+
+p{
+    font-size: 3vw;
+}
+
+
+}

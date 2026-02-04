@@ -1,0 +1,124 @@
+.open {
+    background-image: url('images/abby_section.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    height: 85vh;
+}
+
+.start {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1vw;
+    position: absolute;
+    top: 40%;
+    left: 45%;
+}
+
+.start h1 {
+    font-family: "Amatic SC", sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 6vw;
+    text-shadow: 0 0 1vw rgba(255, 255, 255, 1);
+}
+
+.section_abby {
+    background-image: url('images/abby_section_abby.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    height: auto;
+}
+
+.all {
+    display: flex;
+    flex-direction: row;
+}
+
+.all img {
+    width: 25.625vw;
+    height: 16.146vw;
+    border-radius: 1rem;
+    margin: 2vw;
+}
+
+.all div {
+    display: flex;
+    flex-direction: column;
+    margin: 2vw;
+    text-align: justify;
+    width: 60%;
+}
+
+
+h1 {
+    font-family: "Bebas Neue", sans-serif;
+    color: white;
+}
+
+p {
+    color: white;
+    font-size: 1.30vw;
+    padding: 0.3vw;
+}
+
+.image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image img {
+    width: 27.74524158125915vw;
+    height: 48.16983894582723vw;
+}
+
+.image h1 {
+    color: rgb(255, 0, 0);
+    text-shadow: 0 0 1vw rgb(255, 0, 0);
+    font-size: 5vw;
+}
+
+
+.content p,
+.topic p {
+    color: rgb(255, 0, 0);
+    padding: 0.3vw;
+    text-shadow: 0 0 1vw rgb(255, 0, 0);
+    font-size: 1.3vw;
+}
+
+.content,
+.topic {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: justify;
+    width: 50%;
+    padding: 2vw;
+}
+
+
+
+@media (max-width: 600px) {
+    div.all {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+    }
+
+    p {
+        font-size: 3vw;
+    }
+
+    .start h1 {
+        font-size: 10vw;
+    }
+
+    .content p,
+    .topic p {
+        font-size: 3vw;
+    }
+
+}
